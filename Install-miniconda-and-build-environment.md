@@ -17,10 +17,10 @@
 ```
 $ conda create --name <myenv> python=<a.b>  
 ```
-   - `<myenv>`your environment name, `<a.b>`is python version
-   - I want to create myenv310 and python version is 3.10 which i would like to install in myenv310.
+   - `<myenv>`your environment name, `<a.b>`is python version.
+   - I want to create myenv310 environment and python version for 3.10.
 
-> For example, $ conda create --name myenv310 python=3.10
+> conda create --name myenv310 python=3.10
 
 ![圖片](https://user-images.githubusercontent.com/45706135/177123923-30cfeb78-5dd4-4b5d-835a-21f4fdaefb98.png)
 
@@ -28,18 +28,18 @@ $ conda create --name <myenv> python=<a.b>
 
 ![圖片](https://user-images.githubusercontent.com/45706135/177123986-16438432-647e-4ac3-b55e-711555eaa661.png)
 
-- If you see this image, it represented installment successfully.
+- If you see this image, it represents installment successfully.
 
 ![圖片](https://user-images.githubusercontent.com/45706135/177124266-1e126b57-7161-42c1-9415-cf2c47e032ca.png)
 
-# Enter virtual environment `myenv310` in miniconda 
-- Warning, your environment is in base now, please switch your environment `myenv310`
-- Enter environment：
+# Enter virtual environment `myenv310` in miniconda.
+- Warning, your environment is in base now, please switch your environment to `myenv310`.
+- Enter environment
 
 ```
 $ conda activate <myenv>
 ```
-> For example, $ conda activate myenv310
+> conda activate myenv310
  
 ![圖片](https://user-images.githubusercontent.com/45706135/177126050-0aa9660c-eaa3-4860-af2b-b094f29dcf27.png)
 
