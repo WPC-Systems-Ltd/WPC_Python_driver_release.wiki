@@ -47,7 +47,7 @@ $ conda activate <myenv>
 ```
  $ pip install -r /path/to/requirements.txt
 ```
-> For example, $ pip install -r C:\Users\user\Desktop\requirements.txt
+> pip install -r C:\Users\user\Desktop\requirements.txt
 
 ![圖片](https://user-images.githubusercontent.com/45706135/177126664-839649b0-b9a7-47fe-8a70-e557a36c1234.png)
 ![圖片](https://user-images.githubusercontent.com/45706135/177126855-44c253ec-b5a3-475a-9d5e-19959b91d893.png)
