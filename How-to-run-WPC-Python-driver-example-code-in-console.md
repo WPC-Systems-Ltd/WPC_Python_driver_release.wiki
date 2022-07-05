@@ -3,8 +3,8 @@
 ![圖片](https://user-images.githubusercontent.com/45706135/177237492-248a27f5-1557-4db3-94a3-415371a1bc84.png)
 
 # Download example codes and change directory which you want to run
-- For example, I would like to run example_find_all_devices.py 
-- Then, i change directory to specific folder path
+- For example, I would like to run example_find_all_devices.py. 
+- Then, i change directory to specific folder path.
 ```
  $ cd path_to_your_folder 
 ```
@@ -22,7 +22,7 @@
  
 ![圖片](https://user-images.githubusercontent.com/45706135/177238937-94fd6f8f-6b76-444f-ac05-e8f073cd9ed3.png)
 
-- Then, you will see the results
+- Then, you will see the results.
 
 ![圖片](https://user-images.githubusercontent.com/45706135/177238964-0aeefe68-cc6b-4be7-b869-0a742863b88a.png)
 
