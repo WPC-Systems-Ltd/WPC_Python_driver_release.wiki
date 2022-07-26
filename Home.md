@@ -4,6 +4,6 @@
 #### [Install miniconda and build environment](https://github.com/WPC-systems/WPC_Python_driver_release/wiki/Install-miniconda-and-build-environment)
 
 ## Manual
-#### [User manual for python driver](https://wpc-systems.github.io/WPC_Python_driver_release/)
+#### [User manual for python driver](https://wpc-systems-ltd.github.io/WPC_Python_driver_release/)
 
  
