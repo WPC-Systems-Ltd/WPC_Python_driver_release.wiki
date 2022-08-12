@@ -2,7 +2,7 @@
  - `Miniconda` is a free minimal installer for conda. It is a small, bootstrap version of Anaconda that includes only conda, Python, the packages they depend on, and a small number of other useful packages, including pip, zlib and a few others.
  - Use `miniconda` to create a virtual environment with specific Python version. Prefix `mini-` stand for simplified version of conda.
  - Install necessary packages (for WPC Python driver) via `pip` in miniconda.
- - Following six-step guide to install `miniconda` and build virtual environment. 
+ - Follow six-step guide below to install `miniconda` and build virtual environment. 
 
 # 1. Install miniconda
  - Link: https://docs.conda.io/en/latest/miniconda.html
