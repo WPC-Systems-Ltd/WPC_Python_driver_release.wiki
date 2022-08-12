@@ -1,8 +1,13 @@
-# Open miniconda and enter `myenv310` environment
+# Three steps to run WPC Python driver example codes in console environment.
+1. Open miniconda and enter `myenv310` environment.
+2. Download example codes and change directory which you want to run
+3. Run example code
+
+# 1. Open miniconda and enter `myenv310` environment
 
 ![圖片](https://user-images.githubusercontent.com/45706135/177237492-248a27f5-1557-4db3-94a3-415371a1bc84.png)
 
-# Download example codes and change directory which you want to run
+# 2. Download example codes and change directory which you want to run
 - For example, I would like to run example_find_all_devices.py. 
 - Then, i change directory to specific folder path.
 
@@ -15,7 +20,7 @@ For example:
  
 ![圖片](https://user-images.githubusercontent.com/45706135/177238639-64fbb3e8-260c-496b-bb21-841e8ccaa54f.png)
 
-# Run example code
+# 3. Run example code
 
 Statement:
 ```
