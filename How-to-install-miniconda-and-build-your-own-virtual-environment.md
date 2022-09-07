@@ -9,6 +9,12 @@
  - Choose `Miniconda3 Windows 64-bit` with `Windows` platform.
 <img src='https://user-images.githubusercontent.com/45706135/177120549-55436fbf-3e1e-4cfe-9c46-8376a253af47.png' width="600px"/>
 
+ - Choose Just Me (recommended)
+<img src='https://user-images.githubusercontent.com/45706135/188844421-62385fdb-7765-4f5d-a33e-8f949330734c.jpg' width="600px"/>
+ 
+ - **Do not** click Add Miniconda3 to my PATH environment variable
+<img src='https://user-images.githubusercontent.com/45706135/188845151-ebbe5409-bf52-49a5-95c1-94420bc03fe8.jpg' width="600px"/>
+
 # 2. Open miniconda
 - Open `Anaconda Prompt (miniconda3)` and run it as administrator.
 <img src='https://user-images.githubusercontent.com/45706135/177121424-f2b7f50b-d171-41ab-9d16-1807be6e9277.png' width="600px"/>
