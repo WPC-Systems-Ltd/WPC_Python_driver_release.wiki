@@ -62,7 +62,7 @@ $ pip install wpcsys
 
 # 6. Check installed packages
 ```
- $ pip list- v
+ $ pip list -v 
 ```
 
 <img src='https://user-images.githubusercontent.com/45706135/189511569-7fcf399b-3a10-4ed9-bb4b-896db51a6f65.JPG' width="600px"/> 
