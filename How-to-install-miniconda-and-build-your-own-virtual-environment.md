@@ -50,16 +50,21 @@ $ conda activate <myenv>
 
 <img src='https://user-images.githubusercontent.com/45706135/177126050-0aa9660c-eaa3-4860-af2b-b094f29dcf27.png' width="600px"/>
 
-# 5. Install necessary packages (for WPC Python driver) via `requirement.txt`
+# 5. Installation
+
+Install `wpcsys` using `pip`:
 
 ```
- $ pip install -r /path/to/requirements.txt
+$ pip install wpcsys
 ```
 
-<img src='https://user-images.githubusercontent.com/45706135/177126855-44c253ec-b5a3-475a-9d5e-19959b91d893.png' width="600px"/> 
+<img src='https://user-images.githubusercontent.com/45706135/189511473-427face6-eb71-4653-98ce-9eb82123cc42.JPG' width="600px"/> 
 
 # 6. Check installed packages
 ```
- $ pip list
+ $ pip list- v
 ```
-<img src='https://user-images.githubusercontent.com/45706135/177127621-3cfb31aa-0556-4fac-bb62-393724362692.png' width="600px"/>
+
+<img src='https://user-images.githubusercontent.com/45706135/189511569-7fcf399b-3a10-4ed9-bb4b-896db51a6f65.JPG' width="600px"/> 
+
+ 
