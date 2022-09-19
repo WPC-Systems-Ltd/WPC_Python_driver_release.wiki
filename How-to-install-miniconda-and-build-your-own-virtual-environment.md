@@ -67,7 +67,7 @@ $ pip install wpcsys
 
 <img src='https://user-images.githubusercontent.com/45706135/189511569-7fcf399b-3a10-4ed9-bb4b-896db51a6f65.JPG' width="600px"/> 
 
-# General Conda Commands
+# Useful Conda Commands
 * `conda create --name <your_env_name> python=<Python_version>` : Create new environment, specify version of python, and install packages.
 * `conda activate <your_env_name>` : Activate an environment.
 * `conda deactivate <your_env_name>` : Deactivate an environment. 
