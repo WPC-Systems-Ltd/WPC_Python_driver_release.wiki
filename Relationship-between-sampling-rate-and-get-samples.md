@@ -21,15 +21,19 @@ The following figure illustrates a 1 Hz sine wave sampled by 5 points/s and 25 p
 
 - Number of points to retrieve at once from the buffer
 
-### What happen if we set `get_samples=1000` and `sampling_rate=1000`?
+### What happen if we set `get_samples` = `sampling_rate`?
 
+Let take `get_samples=1000` and `sampling_rate=1000` for example.
 Typically, at a sampling rate of 1K, we can retrieve 1K data points at once, which appears to update once per second.
 It looks like freeze or do nothing.
 
-### What happen if we set `get_samples=100` and `sampling_rate=1000`?
+### What happen if we set `get_samples` < `sampling_rate`?
 
+Let take `get_samples=100` and `sampling_rate=1000` for example.
 Typically, at a sampling rate of 1K, we can retrieve 100 points data points at once, which appears to update 10 times per second.
 It looks like animation.
 
-### What happen if we set `get_samples=2000` and `sampling_rate=1000`?
+### What happen if we set `get_samples` > `sampling_rate`?
+
+Let take `get_samples=2000` and `sampling_rate=1000` for example.
 Typically, at a sampling rate of 1K, we can retrieve 2K data points at once. It only updates the screen once every two seconds, which would feel very slow.
