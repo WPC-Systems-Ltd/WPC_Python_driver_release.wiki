@@ -1,4 +1,4 @@
-In this article, we discuss about how use `slot` and `chip_select`.
+In this article, we discuss about how to use `slot` and `chip_select`.
 Let's take STEM and AIO modules for examples.
 
 ```python
@@ -35,8 +35,8 @@ AI_readOnDemand(slot, timeout=timeout)
 ```python
 data:
           [CH0, CH1, CH2, CH3, CH4, CH5, CH6, CH7, CH0, CH1, CH2, CH3, CH4, CH5, CH6, CH7]
-          |                                     |                                      |
-          |------------->   CS0   <-------------|------------->   CS2   <------------- |
+          |                                       |                                      |
+          |-------------->   CS0   <--------------|------------->   CS2   <------------- |
 　
 ```
 
@@ -45,8 +45,8 @@ data:
 ```python
 data:
           [CH0, CH1, CH2, CH3, CH4, CH5, CH6, CH7, CH0, CH1, CH2, CH3, CH4, CH5, CH6, CH7]
-          |                                     |                                      |
-          |------------->   CS0   <-------------|------------->   CS2   <------------- |
+          |                                       |                                      |
+          |-------------->   CS0   <--------------|------------->   CS2   <------------- |
 [sample0]
 [sample1]
    .
