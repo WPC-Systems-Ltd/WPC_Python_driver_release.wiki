@@ -13,7 +13,9 @@
 #### [2. How to build your own Python code to EXE file](https://github.com/WPC-Systems-Ltd/WPC_Python_driver_release/wiki/How-to-build-your-own-Python-code-to-EXE-file) 
 
 #### [3. Relationship between sampling rate and get samples](https://github.com/WPC-Systems-Ltd/WPC_Python_driver_release/wiki/Relationship-between-sampling-rate-and-get-samples)  
-  
+
+#### [4. How to use CS and slot in STEM product](https://github.com/WPC-Systems-Ltd/WPC_Python_driver_release/wiki/How-to-use-CS-and-slot-in-STEM-product)  
+
 ## Driver API References 
 #### [1. API User guide](https://wpc-systems-ltd.github.io/WPC_Python_driver_release/)
 
